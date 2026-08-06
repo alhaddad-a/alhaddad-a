@@ -62,12 +62,7 @@ engineer = {
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=alhaddad-a&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa&text_color=c9d1d9" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alhaddad-a&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9" />
-</div>
+## 📊 GitHub Activity
 
 <div align="center">
   <img width="70%" src="https://streak-stats.demolab.com?user=alhaddad-a&theme=tokyonight&hide_border=true&background=0d1117&stroke=a78bfa&ring=a78bfa&fire=f472b6&currStreakLabel=a78bfa&sideLabels=a78bfa&dates=8b949e" />
@@ -79,18 +74,11 @@ engineer = {
 
 <div align="center">
 
-<a href="https://github.com/alhaddad-a/mssql-medallion-data-warehouse">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=alhaddad-a&repo=mssql-medallion-data-warehouse&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9&icon_color=f472b6" />
-</a>
-<a href="https://github.com/alhaddad-a/databricks-medallion-pipeline">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=alhaddad-a&repo=databricks-medallion-pipeline&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9&icon_color=f472b6" />
-</a>
-
-<br/><br/>
-
-<a href="https://github.com/alhaddad-a/healthcare-lakehouse-databricks">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=alhaddad-a&repo=healthcare-lakehouse-databricks&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9&icon_color=f472b6" />
-</a>
+| Project | Description | Tech |
+|---|---|---|
+| [🏗️ MSSQL Medallion Data Warehouse](https://github.com/alhaddad-a/mssql-medallion-data-warehouse) | End-to-end Data Warehouse built on Medallion Architecture (Bronze → Silver → Gold) using SQL Server | ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white) ![T-SQL](https://img.shields.io/badge/T--SQL-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white) |
+| [⚡ Databricks Medallion Pipeline](https://github.com/alhaddad-a/databricks-medallion-pipeline) | Scalable ETL pipeline using Databricks and Apache Spark following Medallion Architecture | ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white) ![Spark](https://img.shields.io/badge/Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white) |
+| [🏥 Healthcare Lakehouse](https://github.com/alhaddad-a/healthcare-lakehouse-databricks) | Healthcare Data Lakehouse solution built on Databricks with Delta Lake | ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
 
 </div>
 
