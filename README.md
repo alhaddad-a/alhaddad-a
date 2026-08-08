@@ -62,14 +62,6 @@ engineer = {
 
 ---
 
-## 📊 GitHub Activity
-
-<div align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=alhaddad-a&theme=tokyonight&hide_border=true&background=0d1117&stroke=a78bfa&ring=a78bfa&fire=f472b6&currStreakLabel=a78bfa&sideLabels=a78bfa&dates=8b949e" />
-</div>
-
----
-
 ## 🚀 Featured Projects
 
 <div align="center">
