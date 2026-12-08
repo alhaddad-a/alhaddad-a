@@ -1,108 +1,50 @@
 <div align="center">
 
-<!-- Animated wave banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Abdullah%20Al-Haddad&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Data%20Engineer&descAlignY=58&descSize=20&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Abdullah%20Alhaddad&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Data%20Analyst&descAlignY=58&descSize=20&animation=fadeIn" alt="Abdullah Alhaddad, Data Analyst" />
 
-<!-- Typing SVG intro -->
-<a href="https://github.com/alhaddad-a">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Hey+there!+I'm+Abdullah+%F0%9F%91%8B;Data+Engineer+%7C+Pipeline+Architect;Medallion+Architecture+%7C+Data+Lakehouse;Databricks+%7C+Apache+Spark+%7C+SQL+Server;Based+in+Ankara%2C+T%C3%BCrkiye+%F0%9F%87%B9%F0%9F%87%B7" alt="Typing SVG" />
-</a>
-
-<br/>
-
-<!-- Social badges -->
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdullah-alhaddad-76a101344/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/alhaddad-a)
-[![Profile Views](https://komarev.com/ghpvc/?username=alhaddad-a&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS)](https://github.com/alhaddad-a)
+[![Portfolio](https://img.shields.io/badge/Portfolio-7c3aed?style=for-the-badge&logo=vercel&logoColor=white)](https://alhaddad-a.vercel.app)
 
 </div>
 
----
+## About me
 
-## 🧑‍💻 About Me
+I am a junior Data Analyst based in Ankara, Türkiye, with a B.Sc. in Software Engineering (High Honors). I take a business question from raw data to a clear answer: clean and check the data, build the model, and explain what it means in a report or a short memo.
 
-```python
-engineer = {
-    "name":         "Abdullah Al-Haddad",
-    "location":     "Ankara, Türkiye 🇹🇷",
-    "role":         "Data Engineer",
-    "stack": {
-        "languages":      ["Python", "T-SQL", "PySpark"],
-        "platforms":      ["Databricks", "Microsoft Azure", "SQL Server"],
-        "processing":     ["Apache Spark", "ETL Pipelines", "Jupyter Notebook"],
-    },
-    "architecture":  ["Medallion (Bronze / Silver / Gold)", "Data Lakehouse", "Data Warehouse"],
-    "current_focus": "Building scalable, production-ready data pipelines",
-}
-```
+Open to data analyst internships and junior roles, on-site, remote or with relocation.
 
----
+## Skills
 
-## 🛠️ Data Engineering Stack
+**Analysis and BI:** Power BI, DAX, Power Query, KPI design, data visualization
 
-<div align="center">
+**Data and SQL:** SQL Server, PostgreSQL, Spark SQL, star schema modeling, data cleaning and validation
 
-### 🗄️ Languages & Query
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![T-SQL](https://img.shields.io/badge/T--SQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+**Programming:** Python (pandas, NumPy, scikit-learn), PySpark
 
-### ⚡ Processing & Orchestration
-![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
-![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+**Platforms and tools:** Databricks, Delta Lake, Git, GitHub
 
-### ☁️ Platforms & Tools
-![Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+## Analysis projects
 
-</div>
-
----
-
-## 🚀 Featured Projects
-
-<div align="center">
-
-| Project | Description | Tech |
+| Project | What it answers | Tools |
 |---|---|---|
-| [🏗️ MSSQL Medallion Data Warehouse](https://github.com/alhaddad-a/mssql-medallion-data-warehouse) | End-to-end Data Warehouse built on Medallion Architecture (Bronze → Silver → Gold) using SQL Server | ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white) ![T-SQL](https://img.shields.io/badge/T--SQL-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white) |
-| [⚡ Databricks Medallion Pipeline](https://github.com/alhaddad-a/databricks-medallion-pipeline) | Scalable ETL pipeline using Databricks and Apache Spark following Medallion Architecture | ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white) ![Spark](https://img.shields.io/badge/Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white) |
-| [🏥 Healthcare Lakehouse](https://github.com/alhaddad-a/healthcare-lakehouse-databricks) | Healthcare Data Lakehouse solution built on Databricks with Delta Lake | ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+| [Hospital Operations Analytics](https://github.com/alhaddad-a/hospital-operations-analytics) | Where patient flow gets stuck in 118 NHS acute trusts. 12-hour waits for a bed rose 7.3% while demand rose 2.2%, driven by slower discharges | Power BI, DAX, Power Query |
+| [Harborview Bank Analysis](https://github.com/alhaddad-a/harborview-bank-powerbi-analysis) | Whether a fee rise helped a simulated retail bank. It added $743K net, but a ninefold rise in credit losses made 2025 negative | Power BI, DAX, Power Query |
+| [Prodigy InfoTech Data Science Tasks](https://github.com/alhaddad-a/PRODIGY_DS) | Five analysis tasks, including where and why severe crashes happen in 7.7M US traffic accidents | Python, pandas, scikit-learn |
 
-</div>
+## Data engineering projects
 
----
+| Project | What it does | Tools |
+|---|---|---|
+| [Healthcare Lakehouse](https://github.com/alhaddad-a/healthcare-lakehouse-databricks) | Bronze, Silver and Gold layers that produce five validated analytics tables for Power BI | Databricks, PySpark, Delta Lake |
+| [SQL Server Data Warehouse](https://github.com/alhaddad-a/mssql-medallion-data-warehouse) | CRM and ERP data integrated into a star schema with ETL procedures and SQL data-quality tests | SQL Server, T-SQL |
+| [Databricks Medallion Pipeline](https://github.com/alhaddad-a/databricks-medallion-pipeline) | CRM and ERP CSV data cleaned into a BI-ready star schema | Databricks, Unity Catalog, PySpark |
 
-## 🏗️ What I'm Working On
+## Contact
 
-- 🔭 Building **Medallion Architecture** (Bronze → Silver → Gold) pipelines with SQL Server
-- ⚡ Designing end-to-end **Databricks** workflows with **Apache Spark**
-- 🏥 Developing a **Healthcare Data Lakehouse** on Databricks
-- 📊 Implementing robust **ETL processes** and dimensional data models
-
----
-
-## 📫 Let's Connect
+The best way to reach me is on [LinkedIn](https://www.linkedin.com/in/abdullah-alhaddad-76a101344/). Case studies for each project are on my [portfolio](https://alhaddad-a.vercel.app).
 
 <div align="center">
 
-Interested in data engineering, pipelines, or architecture? Let's talk!
-
-[![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdullah-alhaddad-76a101344/)
-[![GitHub Follow](https://img.shields.io/github/followers/alhaddad-a?label=Follow%20on%20GitHub&style=for-the-badge&color=7c3aed&logo=github)](https://github.com/alhaddad-a)
-
-</div>
-
----
-
-<div align="center">
-
-<!-- Footer wave -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=100&section=footer" />
-
-<sub>⭐ If you find my projects useful, consider giving them a star!</sub>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=100&section=footer" alt="" />
 
 </div>
